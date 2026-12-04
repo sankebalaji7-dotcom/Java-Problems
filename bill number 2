@@ -1,0 +1,18 @@
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int u=sc.nextInt();
+        int bill=100;
+        if(u<=100)
+        bill+=u*2;
+        else if(u<=300)
+        bill+=100 * 2 +(u - 100) * 3;
+        else
+        bill +=100*2 +200 *3 +(u-300)*5;
+        if(bill>1000)
+        bill=bill*110/100;
+        bill=bill*105/100;
+        System.out.println(bill);
+    }
+}

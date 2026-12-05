@@ -1,0 +1,22 @@
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        long n = sc.nextLong();
+        n++;
+
+        while (true) {
+            String s = String.valueOf(n);
+            String rev = new StringBuilder(s).reverse().toString();
+
+            if (s.equals(rev)) {
+                System.out.println(n);
+                break;
+            }
+            n++;
+        }
+    }
+}

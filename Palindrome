@@ -1,0 +1,15 @@
+class Solution {
+    public boolean isPalindrome(int n) {
+        if (n<0){
+            return false;
+        }
+        int og=n;
+        int sum=0;
+        while(n>0){
+           int digit=n%10;
+            sum=sum*10+digit;
+            n=n/10;
+        }
+       return sum==og;
+    }
+}
